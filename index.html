@@ -1,0 +1,43 @@
+Html
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Love ❤️</title>
+<style>
+body{
+text-align:center;
+margin-top:100px;
+font-family:Arial;
+background:#ffe6f0;
+}
+button{
+padding:12px 20px;
+font-size:18px;
+margin:10px;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>Will You Be Mine Forever? ❤️</h1>
+<p>You are my favorite person in this whole world.</p>
+
+<button onclick="yes()">Yes 😍</button>
+<button onmouseover="moveButton(this)">No 🙄</button>
+
+<script>
+function yes(){
+alert("I knew ittt 😭❤️ You can't escape me!");
+}
+
+function moveButton(btn){
+btn.style.position="absolute";
+btn.style.top=Math.random()*500+"px";
+btn.style.left=Math.random()*500+"px";
+}
+</script>
+
+</body>
+</html>
